@@ -1381,5 +1381,36 @@ div[id^="monetag"] {
     color: #172033;
 }
 
+/* LIVE et IA-Images au-dessus des boutons de navigation */
+@media screen and (min-width: 1000px) {
+    .top-buttons {
+        position: absolute;
+        top: 105px;
+        right: 22px;
+        left: auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+        z-index: 1100;
+    }
+
+    .top-buttons .live-button,
+    .top-buttons .IA-Image {
+        position: static;
+        width: 125px;
+        min-width: 125px;
+        height: 48px;
+        min-height: 48px;
+        margin: 0;
+    }
+
+    .right-column {
+        padding-top: 65px;
+    }
+}
+
 
 
