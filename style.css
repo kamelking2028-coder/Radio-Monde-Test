@@ -1363,5 +1363,23 @@ div[id^="monetag"] {
     }
 }
 
+/* RADIO-MONDE — GRAND PANNEAU BLANC DES RADIOS */
+#radios {
+    background: #ffffff;
+    color: #172033;
+    width: 100%;
+    min-height: 320px;
+    padding: 24px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    margin-top: 20px;
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* Cartes des radios sur fond blanc */
+#radios .radio-item {
+    color: #172033;
+}
+
 
 
