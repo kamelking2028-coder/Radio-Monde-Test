@@ -1415,3 +1415,18 @@ div[id^="monetag"] {
         padding-top: 120px;
     }
 }
+/* Suppression complète du grand calendrier */
+.calendar {
+    display: none !important;
+}
+
+/* Date discrète en haut à gauche */
+.date-top {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 3000;
+}
