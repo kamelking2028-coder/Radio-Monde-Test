@@ -1382,6 +1382,8 @@ div[id^="monetag"] {
 }
 
 /* LIVE et IA-Images au-dessus des boutons de navigation */
+
+/* LIVE et IA-Images empilés à droite */
 @media screen and (min-width: 1000px) {
     .top-buttons {
         position: absolute;
@@ -1389,28 +1391,27 @@ div[id^="monetag"] {
         right: 22px;
         left: auto;
         display: flex;
-        flex-direction: row;
-        justify-content: flex-end;
-        align-items: center;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
         gap: 12px;
         margin: 0;
+        width: 190px;
         z-index: 1100;
     }
 
     .top-buttons .live-button,
     .top-buttons .IA-Image {
         position: static;
-        width: 125px;
-        min-width: 125px;
+        width: 100%;
+        min-width: 0;
         height: 48px;
         min-height: 48px;
         margin: 0;
+        box-sizing: border-box;
     }
 
     .right-column {
-        padding-top: 65px;
+        padding-top: 120px;
     }
 }
-
-
-
