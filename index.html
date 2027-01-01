@@ -65,25 +65,20 @@ if ("serviceWorker" in navigator) {
 </div>
 
 <!-- Calendrier -->
-<section class="post calendar">
-  <h2>📅 Calendrier du jour</h2>
-  <div id="calendar-box">
-    <div id="calendar-day"></div>
-    <div id="calendar-month"></div>
-    <div id="calendar-year"></div>
-  </div>
-</section>
+<!-- Date automatique en haut à gauche -->
+<div class="date-top" id="date-top"></div>
 
 <script>
-  const date = new Date();
-  const optionsMonth = { month: 'long' };
-  const day = date.getDate();
-  const month = date.toLocaleDateString('fr-FR', optionsMonth);
-  const year = date.getFullYear();
+(function afficherDate() {
+    const maintenant = new Date();
+    const dateElement = document.getElementById("date-top");
 
-  document.getElementById('calendar-day').textContent = day;
-  document.getElementById('calendar-month').textContent = month.charAt(0).toUpperCase() + month.slice(1);
-  document.getElementById('calendar-year').textContent = year;
+    dateElement.textContent = maintenant.toLocaleDateString("fr-FR", {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+    });
+})();
 </script>
 
 
